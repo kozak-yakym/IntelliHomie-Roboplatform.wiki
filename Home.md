@@ -67,13 +67,13 @@ The Firmware is the low-level software that directly interacts with the robot's 
 - **Interaction:** Works with all modules to optimize power usage.
 
 # Installation
-*Currently under development.* Detailed installation and configuration instructions will be provided upon completion. For updates and more information, please refer to the Wiki.
+*Currently under development.* Detailed installation and configuration instructions will be provided upon completion. For updates and more information, please refer to the Page (under development).
 
 # Usage
-*Currently under development.* Examples of how to use the main features will be available soon. For more details, check the Wiki.
+*Currently under development.* Examples of how to use the main features will be available soon. For more details, check the Page (under development).
 
 # Contributing
-*Note: Contributions are not currently being accepted.* The project's architecture and strategic vision are still in the formulation stages. Once the foundation is established, guidelines for contributions will be provided. Please refer to the Wiki for future updates on how you can contribute.
+*Note: Contributions are not currently being accepted.* The project's architecture and strategic vision are still in the formulation stages. Once the foundation is established, guidelines for contributions will be provided. Please refer to the Page (under development) for future updates on how you can contribute.
 
 # License
 This project is released under a permissive license, allowing everyone to use, modify, and distribute the code as they see fit. However, it may incorporate modules with different licenses, which will be clearly indicated in their respective subdirectories.
