@@ -23,3 +23,12 @@ I could have sought the datasheet for the microcontroller, but that path seemed 
 The previous functionality of the robot would be mirrored, save for the connection to the original app—its API remained elusive, and reverse engineering was a road too long. Instead, I envisioned additions: a servo for head rotation, an ultrasonic sonar like its robotic kin, and an infrared projector for the camera's night vision.
 
 My immediate plans? To equip my robot with a lithium-polymer battery and a charging station—perhaps contact, like the robotic vacuums, to avoid the tangle of wires. However, the contactless future beckons me, and we'll see how soon I accept this challenge.
+
+# New schematics diagram
+
+![image](https://github.com/kozak-yakym/IntelliHomie-Roboplatform/assets/32223243/69b9771c-df81-42da-81f3-d7f954ce32ff)
+
+You can find my more detailed diagram in pdf format at [this link](https://github.com/kozak-yakym/IntelliHomie-Roboplatform/blob/develop/Schematics/intellihomie-cyberrobot-mod/intellihomie-roboplatform-schematics.pdf).
+Also, the repository contains the source files of the project in KiCAD.
+
+
